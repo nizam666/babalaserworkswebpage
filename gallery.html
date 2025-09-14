@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Baba Laser Works</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <img src="C:\Users\admin\Downloads\baba.png" alt="Baba Laser Works logo featuring stylized laser engraving design with bold modern text Baba Laser Works, set against a clean background, conveying a professional and creative atmosphere" class="logo">
+            <h1>Baba Laser Works</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="slideshow-container" style="max-width:700px;margin:0 auto 2rem auto;">
+            <img id="slideshow-img" src="C:\Users\admin\Downloads\Mubarak\sample (1).jpg" alt="Slideshow image" style="width:100%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);height:400px;object-fit:cover;">
+            <div style="text-align:center;margin-top:0.5rem;">
+                <button onclick="prevSlide()">&#10094; Prev</button>
+                <button onclick="nextSlide()">Next &#10095;</button>
+            </div>
+        </div>
+        <script>
+        const slideImages = [
+            "C:/Users/admin/Downloads/Mubarak/sample (1).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (2).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (3).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (4).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (5).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (6).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (7).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (8).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (9).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (10).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (11).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (12).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (13).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (14).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (15).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (16).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (17).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (18).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (19).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (20).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (21).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (22).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (23).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (24).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (25).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (26).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (27).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (28).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (29).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (30).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (31).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (32).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (33).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (34).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (35).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (36).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (37).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (38).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (39).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (40).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (41).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (42).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (43).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (44).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (45).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (46).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (47).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (48).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (49).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (50).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (51).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (52).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (53).jpg",
+            "C:/Users/admin/Downloads/Mubarak/sample (54).jpg"
+        ];
+        let slideIndex = 0;
+        function showSlide(idx) {
+            const img = document.getElementById('slideshow-img');
+            slideIndex = (idx + slideImages.length) % slideImages.length;
+            img.src = slideImages[slideIndex];
+        }
+        function nextSlide() { showSlide(slideIndex + 1); }
+        function prevSlide() { showSlide(slideIndex - 1); }
+        // Optional: auto-advance every 4 seconds
+        // setInterval(() => { nextSlide(); }, 4000);
+        </script>
+        <div class="gallery-grid">
+            <!-- 30 images with improved alt text -->
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (1).jpg" alt="Laser-engraved wooden plaque with floral pattern and 'Mubarak' text, polished wood background">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (2).jpg" alt="Wooden plaque with geometric engraving and 'Mubarak' in calligraphy, smooth surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (3).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' script, polished surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (4).jpg" alt="Wooden plaque, detailed floral and geometric engraving, 'Mubarak' script">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (4).jpg" alt="Wooden plaque, intricate floral engraving, 'Mubarak' text, festive atmosphere">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (5).jpg" alt="Ornate wooden plaque, floral and geometric engraving, 'Mubarak' script">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (6).jpg" alt="Wooden plaque, laser-engraved, floral motif, 'Mubarak' text">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (7).jpg" alt="Wooden plaque, geometric and floral engraving, 'Mubarak' calligraphy">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (8).jpg" alt="Wooden plaque, intricate engraving, 'Mubarak' in elegant script">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (9).jpg" alt="Wooden plaque, floral and geometric engraving, 'Mubarak' text">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (10).jpg" alt="Wooden plaque, laser-engraved, 'Mubarak' in calligraphy, polished surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (11).jpg" alt="Wooden plaque, detailed engraving, 'Mubarak' script, festive look">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (12).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' text, polished finish">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (13).jpg" alt="Wooden plaque, geometric and floral engraving, 'Mubarak' calligraphy">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (14).jpg" alt="Laser-engraved wooden plaque, floral pattern, 'Mubarak' text, polished background">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (15).jpg" alt="Wooden plaque, geometric engraving, 'Mubarak' in calligraphy, smooth surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (16).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' script, polished surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (17).jpg" alt="Wooden plaque, detailed floral and geometric engraving, 'Mubarak' script">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (18).jpg" alt="Laser-engraved wooden plaque, floral pattern, 'Mubarak' text, polished background">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (19).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' text, festive look">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (20).jpg" alt="Wooden plaque, geometric and floral engraving, 'Mubarak' calligraphy">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (21).jpg" alt="Wooden plaque, intricate engraving, 'Mubarak' in elegant script">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (22).jpg" alt="Wooden plaque, floral and geometric engraving, 'Mubarak' text">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (23).jpg" alt="Wooden plaque, laser-engraved, 'Mubarak' in calligraphy, polished surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (24).jpg" alt="Wooden plaque, detailed engraving, 'Mubarak' script, festive look">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (25).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' text, polished finish">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (26).jpg" alt="Wooden plaque, geometric and floral engraving, 'Mubarak' calligraphy">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (27).jpg" alt="Laser-engraved wooden plaque, floral pattern, 'Mubarak' text, polished background">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (28).jpg" alt="Wooden plaque, geometric engraving, 'Mubarak' in calligraphy, smooth surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (29).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' script, polished surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (30).jpg" alt="Wooden plaque, detailed floral and geometric engraving, 'Mubarak' script">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (31).jpg" alt="Laser-engraved wooden plaque, floral pattern, 'Mubarak' text, polished background">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (32).jpg" alt="Wooden plaque, geometric engraving, 'Mubarak' in calligraphy, smooth surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (33).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' script, polished finish">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (34).jpg" alt="Wooden plaque, geometric and floral engraving, 'Mubarak' calligraphy">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (35).jpg" alt="Laser-engraved wooden plaque, floral pattern, 'Mubarak' text, polished background">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (36).jpg" alt="Wooden plaque, geometric engraving, 'Mubarak' in calligraphy, smooth surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (37).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' script, polished surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (38).jpg" alt="Wooden plaque, detailed floral and geometric engraving, 'Mubarak' script">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (39).jpg" alt="Laser-engraved wooden plaque, floral pattern, 'Mubarak' text, polished background">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (40).jpg" alt="Wooden plaque, geometric engraving, 'Mubarak' in calligraphy, smooth surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (41).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' script, polished finish">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (1).jpg" alt="Laser-engraved wooden plaque with floral pattern and 'Mubarak' text, polished wood background (duplicate)">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (42).jpg" alt="Wooden plaque, geometric and floral engraving, 'Mubarak' calligraphy">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (43).jpg" alt="Wooden plaque, intricate engraving, 'Mubarak' in elegant script">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (44).jpg" alt="Wooden plaque, floral and geometric engraving, 'Mubarak' text">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (45).jpg" alt="Wooden plaque, laser-engraved, 'Mubarak' in calligraphy, polished surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (46).jpg" alt="Wooden plaque, detailed engraving, 'Mubarak' script, festive look">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (47).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' text, polished finish">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (48).jpg" alt="Wooden plaque, geometric and floral engraving, 'Mubarak' calligraphy">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (49).jpg" alt="Laser-engraved wooden plaque, floral pattern, 'Mubarak' text, polished background">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (50).jpg" alt="Wooden plaque, geometric engraving, 'Mubarak' in calligraphy, smooth surface">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (51).jpg" alt="Wooden plaque, floral engraving, 'Mubarak' script, polished finish">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (52).jpg" alt="Sample Engraving 12">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (53).jpg" alt="Sample Engraving 13">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (54).jpg" alt="Sample Engraving 14">
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Baba Laser Works. All rights reserved.</p>
+    </footer>
+</body>
+</html>

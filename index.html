@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baba Laser Engraving Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <img src="C:\Users\admin\Downloads\baba.png" alt="Baba Laser Works logo featuring stylized engraving tools and elegant lettering on a clean background, conveying a professional and welcoming atmosphere" class="logo">
+            <h1>Baba Laser Works</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home">
+        <h2>Welcome to Baba Laser Works</h2>
+        <p>Your one-stop shop for custom laser engraving on Gold and Silver work!</p>
+    </section>
+    <section id="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Custom Engraving</li>
+            <li>custom Hangraving</li>
+            <li>Personalized Gifts</li>
+            <li>Corporate Branding</li>
+            <li>Signage & Awards</li>
+            <li>All Types of Laser Cutting</li>
+            <li>Laser Soldering On Ornaments</li>
+        </ul>
+    </section>
+    <!-- Gallery section moved to gallery.html -->
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (1).jpg" alt="Gold ornament being laser engraved with intricate floral patterns on a polished surface in a well-lit workshop setting, conveying a sense of precision and craftsmanship">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (38).jpg" alt="Silver jewelry piece being precisely engraved with a delicate geometric pattern by a laser machine in a clean, well-lit workshop, highlighting attention to detail and a sense of skilled craftsmanship">
+            <img src="C:\Users\admin\Downloads\Mubarak\sample (57).jpg" alt="Gold pendant being laser engraved with an intricate floral design on a polished surface in a bright workshop, showcasing skilled craftsmanship and a sense of precision and artistry">
+        </div>
+        <div style="text-align:center; margin-top:1rem;">
+            <a href="gallery.html" class="button">View Full Gallery</a>
+        </div>
+    </section>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Baba Laser Engraving Shop has been providing high-quality engraving services for over 10 years. We pride ourselves on craftsmanship and customer satisfaction. And you can contact us on +917010888168 && +919087048855</p>
+    </section>
+    <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="submit.php" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="number">Phone Number:</label>
+        <input type="tel" id="number" name="number" pattern="[0-9\-\+\s]{7,15}" required>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+    </section>
+    <footer>
+        <p>&copy; 2025 Baba Laser Works. All rights reserved.</p>
+    </footer>
+</body>
+</html>
