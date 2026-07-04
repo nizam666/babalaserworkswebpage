@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Baba Laser Works | Laser Engraving Portfolio</title>
+  <meta name="description" content="Browse our portfolio of premium laser engraving work on gold and silver jewelry, ornaments, and custom gifts at Baba Laser Works.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NAVIGATION ─────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html#home" class="nav-brand">
+      <img src="baba.png" alt="Baba Laser Works logo" class="nav-logo">
+      <span class="nav-brand-text">Baba Laser Works</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#home" id="nav-home">Home</a></li>
+      <li><a href="index.html#services" id="nav-services">Services</a></li>
+      <li><a href="gallery.html" class="active" id="nav-gallery">Gallery</a></li>
+      <li><a href="index.html#about" id="nav-about">About</a></li>
+      <li><a href="index.html#contact" id="nav-contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── PAGE HERO ───────────────────────────────── -->
+  <div class="page-hero">
+    <div style="position:relative; z-index:2;">
+      <span class="section-tag">Our Portfolio</span>
+      <h1 class="section-title" style="font-size: clamp(2.2rem, 5vw, 3.8rem); margin: 1rem 0;">
+        Craftsmanship Gallery
+      </h1>
+      <div class="laser-line"></div>
+      <p class="section-subtitle">63+ pieces of precision laser artistry on gold, silver, and precious metals.</p>
+    </div>
+  </div>
+
+  <!-- ── GALLERY GRID ────────────────────────────── -->
+  <section class="section" style="padding-top: 40px;">
+    <div class="container">
+
+      <!-- Filter tabs (visual only) -->
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap; justify-content:center; margin-bottom: 2.5rem;" class="reveal">
+        <button class="filter-btn active" onclick="filterGallery(this, 'all')" id="filter-all">All Work</button>
+        <button class="filter-btn" onclick="filterGallery(this, 'engraving')" id="filter-engraving">Engraving</button>
+        <button class="filter-btn" onclick="filterGallery(this, 'jewelry')" id="filter-jewelry">Jewelry</button>
+        <button class="filter-btn" onclick="filterGallery(this, 'ornament')" id="filter-ornament">Ornaments</button>
+      </div>
+
+      <div class="gallery-full-grid reveal" id="galleryGrid">
+        <div class="gallery-full-item" data-category="engraving" data-index="0" onclick="openLightbox(0)">
+          <img src="sample (1).jpg" alt="Laser-engraved floral pattern, polished gold surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="1" onclick="openLightbox(1)">
+          <img src="sample (2).jpg" alt="Geometric laser engraving on silver jewelry" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="2" onclick="openLightbox(2)">
+          <img src="sample (3).jpg" alt="Floral engraving with elegant script on polished surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="3" onclick="openLightbox(3)">
+          <img src="sample (4).jpg" alt="Detailed floral and geometric engraving on jewellery" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="4" onclick="openLightbox(4)">
+          <img src="sample (5).jpg" alt="Ornate engraving with calligraphic script" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="5" onclick="openLightbox(5)">
+          <img src="sample (6).jpg" alt="Laser-engraved wooden plaque with floral motif" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="6" onclick="openLightbox(6)">
+          <img src="sample (7).jpg" alt="Geometric and floral engraving on precious metal" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="7" onclick="openLightbox(7)">
+          <img src="sample (8).jpg" alt="Intricate engraving in elegant script" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="8" onclick="openLightbox(8)">
+          <img src="sample (9).jpg" alt="Floral and geometric engraving on ornament" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="9" onclick="openLightbox(9)">
+          <img src="sample (10).jpg" alt="Laser-engraved calligraphy on polished surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="10" onclick="openLightbox(10)">
+          <img src="sample (11).jpg" alt="Detailed engraving with festive script" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="11" onclick="openLightbox(11)">
+          <img src="sample (12).jpg" alt="Floral engraving with polished finish" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="12" onclick="openLightbox(12)">
+          <img src="sample (13).jpg" alt="Geometric and floral calligraphy engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="13" onclick="openLightbox(13)">
+          <img src="sample (14).jpg" alt="Laser-engraved floral pattern on polished background" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="14" onclick="openLightbox(14)">
+          <img src="sample (15).jpg" alt="Geometric engraving with calligraphy on smooth surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="15" onclick="openLightbox(15)">
+          <img src="sample (16).jpg" alt="Floral script engraving on polished surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="16" onclick="openLightbox(16)">
+          <img src="sample (17).jpg" alt="Detailed floral geometric engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="17" onclick="openLightbox(17)">
+          <img src="sample (18).jpg" alt="Laser-engraved floral pattern on polished background" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="18" onclick="openLightbox(18)">
+          <img src="sample (19).jpg" alt="Floral engraving with festive appearance" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="19" onclick="openLightbox(19)">
+          <img src="sample (20).jpg" alt="Geometric and floral calligraphy engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="20" onclick="openLightbox(20)">
+          <img src="sample (21).jpg" alt="Intricate engraving in elegant script" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="21" onclick="openLightbox(21)">
+          <img src="sample (22).jpg" alt="Floral and geometric text engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="22" onclick="openLightbox(22)">
+          <img src="sample (23).jpg" alt="Laser-engraved calligraphy on polished surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="23" onclick="openLightbox(23)">
+          <img src="sample (24).jpg" alt="Detailed engraving with festive script" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="24" onclick="openLightbox(24)">
+          <img src="sample (25).jpg" alt="Floral engraving with polished finish" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="25" onclick="openLightbox(25)">
+          <img src="sample (26).jpg" alt="Geometric and floral calligraphy engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="26" onclick="openLightbox(26)">
+          <img src="sample (27).jpg" alt="Laser-engraved floral pattern on polished background" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="27" onclick="openLightbox(27)">
+          <img src="sample (28).jpg" alt="Geometric engraving with calligraphy" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="28" onclick="openLightbox(28)">
+          <img src="sample (29).jpg" alt="Floral script engraving on polished surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="29" onclick="openLightbox(29)">
+          <img src="sample (30).jpg" alt="Detailed floral geometric engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="30" onclick="openLightbox(30)">
+          <img src="sample (31).jpg" alt="Laser-engraved floral pattern on polished background" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="31" onclick="openLightbox(31)">
+          <img src="sample (32).jpg" alt="Geometric engraving with calligraphy on smooth surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="32" onclick="openLightbox(32)">
+          <img src="sample (33).jpg" alt="Floral engraving with polished finish" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="33" onclick="openLightbox(33)">
+          <img src="sample (34).jpg" alt="Geometric and floral calligraphy engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="34" onclick="openLightbox(34)">
+          <img src="sample (35).jpg" alt="Laser-engraved floral pattern on polished background" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="35" onclick="openLightbox(35)">
+          <img src="sample (36).jpg" alt="Geometric engraving with calligraphy" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="36" onclick="openLightbox(36)">
+          <img src="sample (37).jpg" alt="Floral script engraving on polished surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="37" onclick="openLightbox(37)">
+          <img src="sample (38).jpg" alt="Detailed floral geometric engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="38" onclick="openLightbox(38)">
+          <img src="sample (39).jpg" alt="Laser-engraved floral pattern on polished background" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="39" onclick="openLightbox(39)">
+          <img src="sample (40).jpg" alt="Geometric engraving with calligraphy on smooth surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="40" onclick="openLightbox(40)">
+          <img src="sample (41).jpg" alt="Floral engraving with polished finish" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="41" onclick="openLightbox(41)">
+          <img src="sample (42).jpg" alt="Geometric and floral calligraphy engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="42" onclick="openLightbox(42)">
+          <img src="sample (43).jpg" alt="Intricate engraving in elegant script" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="43" onclick="openLightbox(43)">
+          <img src="sample (44).jpg" alt="Floral and geometric text engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="44" onclick="openLightbox(44)">
+          <img src="sample (45).jpg" alt="Laser-engraved calligraphy on polished surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="45" onclick="openLightbox(45)">
+          <img src="sample (46).jpg" alt="Detailed engraving with festive script" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="46" onclick="openLightbox(46)">
+          <img src="sample (47).jpg" alt="Floral engraving with polished finish" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="47" onclick="openLightbox(47)">
+          <img src="sample (48).jpg" alt="Geometric and floral calligraphy engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="48" onclick="openLightbox(48)">
+          <img src="sample (49).jpg" alt="Laser-engraved floral pattern on polished background" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="49" onclick="openLightbox(49)">
+          <img src="sample (50).jpg" alt="Geometric engraving with calligraphy" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="50" onclick="openLightbox(50)">
+          <img src="sample (51).jpg" alt="Floral engraving with polished finish" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="51" onclick="openLightbox(51)">
+          <img src="sample (52).jpg" alt="Custom laser engraving piece" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="52" onclick="openLightbox(52)">
+          <img src="sample (53).jpg" alt="Custom laser engraving piece" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="53" onclick="openLightbox(53)">
+          <img src="sample (54).jpg" alt="Custom laser engraving piece" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="54" onclick="openLightbox(54)">
+          <img src="sample (55).jpg" alt="Intricate laser engraving on precious metal" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="55" onclick="openLightbox(55)">
+          <img src="sample (56).jpg" alt="Laser engraving on ornamental piece" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="56" onclick="openLightbox(56)">
+          <img src="sample (57).jpg" alt="Gold pendant with intricate laser-engraved floral design" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="57" onclick="openLightbox(57)">
+          <img src="sample (58).jpg" alt="Laser engraving on polished metal surface" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="58" onclick="openLightbox(58)">
+          <img src="sample (59).jpg" alt="Detailed ornament engraving" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="59" onclick="openLightbox(59)">
+          <img src="sample (60).jpg" alt="Premium laser engraving showcase" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="jewelry" data-index="60" onclick="openLightbox(60)">
+          <img src="sample (61).jpg" alt="Jewelry laser engraving detail" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="ornament" data-index="61" onclick="openLightbox(61)">
+          <img src="sample (62).jpg" alt="Ornamental laser engraving work" loading="lazy">
+        </div>
+        <div class="gallery-full-item" data-category="engraving" data-index="62" onclick="openLightbox(62)">
+          <img src="sample (63).jpg" alt="Final laser engraving showcase piece" loading="lazy">
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 3rem;" class="reveal">
+        <a href="index.html#contact" class="btn btn-primary" id="gallery-quote-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Request a Custom Quote
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── LIGHTBOX ────────────────────────────────── -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+    <button class="lightbox-close" onclick="closeLightbox()" id="lightbox-close-btn" aria-label="Close lightbox">&#x2715;</button>
+    <button class="lightbox-nav lightbox-prev" onclick="moveLightbox(-1)" id="lightbox-prev-btn" aria-label="Previous image">&#10094;</button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="Gallery image enlarged">
+    <button class="lightbox-nav lightbox-next" onclick="moveLightbox(1)" id="lightbox-next-btn" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <!-- ── FOOTER ──────────────────────────────────── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">Baba Laser Works</div>
+      <p class="footer-copy">&copy; 2025 Baba Laser Works. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ── STYLES: filter buttons ─────────────────── -->
+  <style>
+    .filter-btn {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: var(--text-muted);
+      padding: 8px 22px;
+      border-radius: 50px;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: var(--transition);
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: rgba(201,168,76,0.12);
+      border-color: rgba(201,168,76,0.5);
+      color: var(--gold);
+    }
+    .gallery-full-item.hidden {
+      display: none;
+    }
+  </style>
+
+  <!-- ── SCRIPTS ─────────────────────────────────── -->
+  <script>
+    // ─ Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+
+    // ─ Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks  = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    // ─ Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => revealObserver.observe(el));
+
+    // ─ Gallery filter
+    const galleryItems = document.querySelectorAll('.gallery-full-item');
+    function filterGallery(btn, category) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      galleryItems.forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    }
+
+    // ─ Lightbox
+    const allImages = Array.from(galleryItems).map(item => ({
+      src: item.querySelector('img').src,
+      alt: item.querySelector('img').alt
+    }));
+    let currentIdx = 0;
+
+    function openLightbox(idx) {
+      currentIdx = idx;
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightboxImg');
+      img.src = allImages[idx].src;
+      img.alt = allImages[idx].alt;
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function moveLightbox(dir) {
+      currentIdx = (currentIdx + dir + allImages.length) % allImages.length;
+      const img = document.getElementById('lightboxImg');
+      img.src = allImages[currentIdx].src;
+      img.alt = allImages[currentIdx].alt;
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (!document.getElementById('lightbox').classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') moveLightbox(1);
+      if (e.key === 'ArrowLeft')  moveLightbox(-1);
+    });
+
+    // Click outside to close
+    document.getElementById('lightbox').addEventListener('click', function(e) {
+      if (e.target === this) closeLightbox();
+    });
+  </script>
+
+</body>
+</html>
